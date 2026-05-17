@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RY Kitchen</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/game.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">RY <span>Kitchen</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="game.html" class="active nav-cta">Play Game</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Start Screen -->
+  <div class="game-screen active" id="startScreen">
+    <div class="screen-card">
+      <p class="section-label" style="margin-bottom: var(--space-md);">Mini Game</p>
+      <h2>Perfect Grill Challenge</h2>
+      <p>Watch the steak cook. Hit Serve at exactly the right moment to land a perfect cook. Time it too early or too late and you lose points.</p>
+
+      <div class="how-to-play">
+        <h3>How to Play</h3>
+        <div class="how-to-play-row">
+          <div class="zone-dot raw"></div>
+          <p><strong>0–30% Raw</strong> - Too soon. Serve now and earn 0 points.</p>
+        </div>
+        <div class="how-to-play-row">
+          <div class="zone-dot perfect"></div>
+          <p><strong>31–70% Perfect</strong> - The sweet spot. Earn 50–100 points.</p>
+        </div>
+        <div class="how-to-play-row">
+          <div class="zone-dot burned"></div>
+          <p><strong>71–100% Burned</strong> - Too late. Earn only 10 points.</p>
+        </div>
+      </div>
+
+      <p style="margin-bottom:var(--space-lg);">You have <strong style="color:var(--white);">5 rounds</strong> to earn the highest rank possible.</p>
+      <button class="serve-btn" onclick="Game.start()" style="max-width:280px;margin:0 auto;display:block;">Start Cooking</button>
+    </div>
+  </div>
+
+  <!-- End Screen -->
+  <div class="game-screen" id="endScreen">
+    <div class="screen-card">
+      <p class="section-label" style="margin-bottom:var(--space-md);">Game Over</p>
+      <h2>Results</h2>
+      <div class="end-score" id="endScore">0</div>
+      <div class="end-score-label">Total Score</div>
+      <div class="rank-badge" id="rankBadge">Beginner</div>
+      <p id="rankMessage">Keep practicing - every great chef starts somewhere.</p>
+      <div style="display:flex;gap:var(--space-md);justify-content:center;flex-wrap:wrap;">
+        <button class="serve-btn" onclick="Game.restart()" style="max-width:200px;">Play Again</button>
+        <a href="menu.html" class="btn btn-secondary" style="color:var(--white);border-color:rgba(255,255,255,0.3);">View Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Game Page -->
+  <div class="game-page">
+    <div class="game-header">
+      <div class="container">
+        <div class="game-title-block">
+          <p class="section-label">Mini Game</p>
+          <h1>Perfect Grill Challenge</h1>
+        </div>
+        <div class="game-score-display">
+          <div class="score-label">Score</div>
+          <div class="score-value" id="scoreDisplay">0</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="game-arena">
+      <div class="container">
+
+        <!-- Round Info -->
+        <div class="round-info">
+          <div class="round-stat">
+            <div class="round-stat-value" id="roundDisplay">1</div>
+            <div class="round-stat-label">Round</div>
+          </div>
+          <div class="round-stat">
+            <div class="round-stat-value" id="roundsLeft">5</div>
+            <div class="round-stat-label">Remaining</div>
+          </div>
+          <div class="round-stat">
+            <div class="round-stat-value" id="lastPoints">-</div>
+            <div class="round-stat-label">Last Points</div>
+          </div>
+        </div>
+
+        <!-- Grill Stage -->
+        <div class="grill-stage">
+
+          <!-- Steak Visual -->
+          <div class="steak-container" id="steakContainer">
+            <div class="heat-ring" id="heatRing"></div>
+
+            <svg class="steak-svg" viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg" id="steakSvg">
+              <!-- Steak body -->
+              <ellipse id="steakBody" cx="80" cy="58" rx="70" ry="42" fill="#C8795A"/>
+              <!-- Fat marbling -->
+              <ellipse id="steakFat1" cx="55" cy="45" rx="18" ry="8" fill="#E8C8A8" opacity="0.7"/>
+              <ellipse id="steakFat2" cx="110" cy="70" rx="14" ry="6" fill="#E8C8A8" opacity="0.6"/>
+              <ellipse id="steakFat3" cx="80" cy="35" rx="10" ry="5" fill="#E8C8A8" opacity="0.5"/>
+              <!-- Grill marks (shown when cooking) -->
+              <line id="grill1" x1="40" y1="40" x2="120" y2="40" stroke="rgba(0,0,0,0)" stroke-width="4" stroke-linecap="round"/>
+              <line id="grill2" x1="35" y1="58" x2="125" y2="58" stroke="rgba(0,0,0,0)" stroke-width="4" stroke-linecap="round"/>
+              <line id="grill3" x1="40" y1="76" x2="120" y2="76" stroke="rgba(0,0,0,0)" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- Cook Progress Bar -->
+          <div class="cook-bar-wrapper">
+            <div class="cook-bar-label">
+              <span>Cook Progress</span>
+              <span id="cookPercent">0%</span>
+            </div>
+            <div class="cook-bar-track">
+              <div class="cook-bar-zones">
+                <div class="zone-raw"></div>
+                <div class="zone-perfect"></div>
+                <div class="zone-burned"></div>
+              </div>
+              <div class="cook-bar-fill" id="cookBarFill"></div>
+              <div class="cook-bar-indicator" id="cookBarIndicator" style="left:0%"></div>
+            </div>
+            <div class="cook-zone-labels">
+              <span class="raw-label">Raw</span>
+              <span class="perfect-label">Perfect</span>
+              <span class="burned-label">Burned</span>
+            </div>
+          </div>
+
+          <!-- Serve Button -->
+          <button class="serve-btn" id="serveBtn" onclick="Game.serve()">Serve Now</button>
+
+        </div>
+
+        <!-- Feedback -->
+        <div class="feedback-display">
+          <div class="feedback-label" id="feedbackLabel"></div>
+          <div class="feedback-points" id="feedbackPoints"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    });
+  </script>
+
+</body>
+</html>

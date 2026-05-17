@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RY Kitchen</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">RY <span>Kitchen</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="game.html" class="nav-cta">Play Game</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Menu Hero -->
+  <section class="menu-hero">
+    <div class="container">
+      <p class="section-label">What We Serve</p>
+      <h1 class="section-title">Our Menu</h1>
+      <p>Every dish crafted with care. Browse our full selection below.</p>
+
+      <div class="menu-filter">
+        <button class="filter-btn active" data-filter="all">All Items</button>
+        <button class="filter-btn" data-filter="mains">Mains</button>
+        <button class="filter-btn" data-filter="sides">Sides</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Grid -->
+  <section class="menu-section">
+    <div class="container">
+
+      <!-- Mains -->
+      <div class="menu-category-label">
+        <h2>Mains</h2>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://www.beefbandits.de/media/fe/87/7e/1770724704/rib-i-steak.jpg?ts=1770724704" alt="Ribeye Steak" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Ribeye Steak</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Ribeye Steak</h3>
+            <p class="menu-card-desc">A prime ribeye grilled to your exact specification. Rich with natural marbling, finished with a compound butter that melts right through.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$18.99</span>
+              <span class="menu-card-badge popular">Popular</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://www.platingsandpairings.com/wp-content/uploads/2018/07/peruvian-chicken-recipe-2-683x1024.jpg" alt="Grilled Chicken Plate" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Grilled Chicken Plate</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Grilled Chicken Plate</h3>
+            <p class="menu-card-desc">Herb-marinated chicken breast, charred to perfection and served alongside seasoned rice and fresh greens.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$12.99</span>
+              <span class="menu-card-badge">Classic</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://cdn.media.amplience.net/i/traeger/Party-Ribs-Pile?scaleFit=poi%26%24poi2%24&fmt=auto&w=1680&qlt=default" alt="BBQ Ribs" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>BBQ Ribs</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">BBQ Ribs</h3>
+            <p class="menu-card-desc">Slow-smoked pork ribs glazed with our house BBQ sauce. Fall-off-the-bone tender, with a caramelized bark worth savoring.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$16.99</span>
+              <span class="menu-card-badge popular">Popular</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://www.thedorsetmeatcompany.co.uk/theme-content/uploads/2020/09/DMC-Sig_Blue-Dorset_Burger-1024x1024.jpg" alt="Beef Burger" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Beef Burger</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Beef Burger</h3>
+            <p class="menu-card-desc">Double smash patties on a toasted brioche bun, stacked with aged cheddar, caramelized onions, and our secret sauce.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$10.99</span>
+              <span class="menu-card-badge popular">Popular</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://iowagirleats.com/wp-content/uploads/2022/02/Creamy-Mushroom-Parmesan-Pasta-iowagirleats-01.jpg" alt="Creamy Pasta" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Creamy Pasta</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Creamy Pasta</h3>
+            <p class="menu-card-desc">Al dente fettuccine tossed in a silky cream sauce with garlic, parmesan, and fresh cracked black pepper. Simple done right.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$11.49</span>
+              <span class="menu-card-badge">Comfort</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://images.food52.com/56aWMh2Z26WhOThxdVoFCNKx9m0=/43031de0-013f-4cc8-b57f-0685c275a256--2021-0427_sweet-spicy-bbq-chicken-sandwich_3x2_mark-weinberg-319.jpg?w=3840&q=75" alt="Chicken Sandwich" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Chicken Sandwich</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Chicken Sandwich</h3>
+            <p class="menu-card-desc">Crispy buttermilk chicken thigh tucked into a soft potato roll with pickles, coleslaw, and a house hot sauce.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$9.99</span>
+              <span class="menu-card-badge">Classic</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://evseats.com/wp-content/uploads/2018/10/Hawaiian-garlic-shrimp-2-scaled.jpg" alt="Garlic Shrimp" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Garlic Shrimp</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Garlic Shrimp</h3>
+            <p class="menu-card-desc">Jumbo shrimp sauteed in roasted garlic butter with a splash of white wine. Served with crusty bread to soak it all up.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$14.99</span>
+              <span class="menu-card-badge">Chef Pick</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://veganhuggs.com/wp-content/uploads/2019/07/grilled-portobello-mushroom-steaks-3.jpg" alt="Mushroom Steak" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Mushroom Steak</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Mushroom Steak</h3>
+            <p class="menu-card-desc">A hearty sirloin topped with a wild mushroom and thyme reduction. Earthy, rich, and deeply satisfying on every level.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$15.99</span>
+              <span class="menu-card-badge">Chef Pick</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="mains">
+          <div class="menu-card-img">
+            <img src="https://www.aussiemeat.hk/cdn/shop/articles/24xxxx-Recipes-Shopify1080_520x500_cbaed911-6a54-4e5f-a3ff-f93cb57b6282_600x.png?v=1778430165" alt="Grilled Salmon" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Grilled Salmon</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Mains</p>
+            <h3 class="menu-card-name">Grilled Salmon</h3>
+            <p class="menu-card-desc">Atlantic salmon fillet grilled with lemon butter and fresh herbs. Served with roasted vegetables and a light citrus glaze.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$17.99</span>
+              <span class="menu-card-badge">Chef Pick</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Sides -->
+      <div class="menu-category-label" style="margin-top: var(--space-3xl);">
+        <h2>Sides</h2>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card-img">
+            <img src="https://images.food52.com/CUaLm15jGvIb9ikmgdnzP3XZQDE=/993fb5c8-3855-4ad3-96c0-dcc7ea2befb7--french-fries.jpg?w=3840&q=75" alt="Fries" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Fries</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Sides</p>
+            <h3 class="menu-card-name">Fries</h3>
+            <p class="menu-card-desc">Thin-cut, double-fried for maximum crunch. Seasoned with sea salt and served hot. The kind you keep eating without thinking.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$3.49</span>
+              <span class="menu-card-badge">Classic</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="sides">
+          <div class="menu-card-img">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/041/320/105/small/ai-generated-crispy-golden-french-fries-topped-with-gooey-cheese-and-sprinkled-with-spicy-paprika-photo.jpeg" alt="Cheese Fries" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Cheese Fries</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Sides</p>
+            <h3 class="menu-card-name">Cheese Fries</h3>
+            <p class="menu-card-desc">Our crispy fries smothered in a warm, velvety cheddar sauce. Add jalapenos if you want the full experience.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$4.99</span>
+              <span class="menu-card-badge popular">Popular</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-category-label" style="margin-top: var(--space-3xl);">
+        <h2>Desserts</h2>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-card-img">
+            <img src="https://www.tasteofhome.com/wp-content/uploads/2018/01/Lava-Chocolate-Cakes_EXPS_TOHFM25_43967_P2_MD_01_03_3b.jpg" alt="Lava Cake" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Lava Cake</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Desserts</p>
+            <h3 class="menu-card-name">Lava Cake</h3>
+            <p class="menu-card-desc">Warm dark chocolate shell with a flowing molten center. Served with a scoop of vanilla bean ice cream alongside.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$6.99</span>
+              <span class="menu-card-badge popular">Popular</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="desserts">
+          <div class="menu-card-img">
+            <img src="https://www.cookrepublic.com/wp-content/uploads/2023/03/preview-newsletter6.jpg" alt="Cheesecake" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Cheesecake</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Desserts</p>
+            <h3 class="menu-card-name">Cheesecake</h3>
+            <p class="menu-card-desc">New York-style, baked low and slow for a dense, silky texture. Topped with fresh strawberry compote and a graham cracker base.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$5.99</span>
+              <span class="menu-card-badge">Classic</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-category-label" style="margin-top: var(--space-3xl);">
+        <h2>Drinks</h2>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-card-img">
+            <img src="https://www.mygingergarlickitchen.com/wp-content/uploads/2024/05/iced-caramel-latte-recipe-2.jpg" alt="Iced Caramel Latte" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Iced Caramel Latte</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Drinks</p>
+            <h3 class="menu-card-name">Iced Caramel Latte</h3>
+            <p class="menu-card-desc">Cold espresso poured over ice with steamed milk and a generous drizzle of house caramel. Smooth, strong, and sweet.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$4.49</span>
+              <span class="menu-card-badge">Cold Brew</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-card-img">
+            <img src="https://static01.nyt.com/images/2016/08/15/dining/15COOKING-LEMONADE2/15COOKING-LEMONADE2-jumbo.jpg" alt="Lemonade" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Lemonade</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Drinks</p>
+            <h3 class="menu-card-name">Lemonade</h3>
+            <p class="menu-card-desc">Fresh-squeezed lemons, pure cane sugar, and cold water. Bright and clean - the kind of refreshment you actually crave.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$2.99</span>
+              <span class="menu-card-badge">Fresh</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-card-img">
+            <img src="https://food.fnr.sndimg.com/content/dam/images/food/fullset/2022/03/28/cookies-and-cream-milkshake.jpg.rend.hgtvcom.1280.960.85.suffix/1648501387256.webp" alt="Milkshake" onerror="this.style.display='none';this.parentElement.innerHTML='<div class=\'menu-card-img-placeholder\'>Milkshake</div>'" />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-category">Drinks</p>
+            <h3 class="menu-card-name">Milkshake</h3>
+            <p class="menu-card-desc">Thick, hand-spun milkshake available in chocolate, vanilla, and strawberry. The kind that requires two hands to hold properly.</p>
+            <div class="menu-card-footer">
+              <span class="menu-card-price">$5.49</span>
+              <span class="menu-card-badge popular">Popular</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">RY <span>Kitchen</span></div>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="game.html">Game</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // Filter buttons
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const menuCards = document.querySelectorAll('.menu-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filter = btn.dataset.filter;
+        menuCards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
